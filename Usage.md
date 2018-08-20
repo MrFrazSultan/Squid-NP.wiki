@@ -10,19 +10,19 @@ CentOS 5
 
 Run the following one line command to download the SPI installer file to your CentOS 5 server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -rhel5 && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -rhel5 && rm spi`
 
 CentOS 6
 
 Run the following one line command to download the SPI installer file to your CentOS 6 server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -rhel6 && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -rhel6 && rm spi`
 
 CentOS 7
 
 Run the following one line command to download the SPI installer file to your CentOS 7 server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -rhel7 && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -rhel7 && rm spi`
 
 
 ###Debian
@@ -31,25 +31,25 @@ Debian "Squeeze" 6 & Debian "Wheezy" 7
 
 Run the following one line command to download the SPI installer file to your Debian 6 or 7 server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -debian && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -debian && rm spi`
 
 Debian "Jessie" 8
 
 Run the following one line command to download the SPI installer file to your Debian 8 server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -jessie && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -jessie && rm spi`
 
 ###Ubuntu
 
 Run the following one line command to download the SPI installer file to your Ubuntu server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -ubuntu && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -ubuntu && rm spi`
 
 ###Fedora
 
 Run the following one line command to download the SPI installer file to your Fedora server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
-`wget https://raw.githubusercontent.com/MrFrazSultan/SquidProxyScript/master/spi && bash spi -fedora && rm spi`
+`wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -fedora && rm spi`
 
 The SPI installer will do everything by itself. You will only be asked for your desired username and password for the first authorized proxy user.
 
