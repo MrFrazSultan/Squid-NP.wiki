@@ -39,7 +39,7 @@ Run the following one line command to download the SPI installer file to your De
 
 `wget https://raw.githubusercontent.com/MrFrazSultan/Squid-NP/master/spi && bash spi -jessie && rm spi`
 
-`Ubuntu`
+`Ubuntu 18`
 
 Run the following one line command to download the SPI installer file to your Ubuntu server, execute it and let it install and configure Squid (after that the SPI installer file will be removed from your server):
 
@@ -53,6 +53,6 @@ Run the following one line command to download the SPI installer file to your Fe
 
 The SPI installer will do everything by itself. You will only be asked for your desired username and password for the first authorized proxy user.
 
-Use Port `443` Which is HTTPS Port
+Use Port `443` Which is HTTPS Port or `80` Which is HTTP Port.
 
 Originally Posted By [Hidden Refuge](https://github.com/hidden-refuge/spi/)
